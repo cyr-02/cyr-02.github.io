@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYR | Personal Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b1120;
+            color: #e5e7eb;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px 10%;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px 12%;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 75px);
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            font-size: 18px;
+            line-height: 2;
+        }
+
+        .tag {
+            color: #38bdf8;
+            letter-spacing: 3px;
+        }
+
+        .button {
+            display: inline-block;
+            width: fit-content;
+            margin-top: 30px;
+            padding: 13px 25px;
+            border: 1px solid #38bdf8;
+            border-radius: 6px;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 70px 12%;
+        }
+
+        section h2 {
+            margin-bottom: 25px;
+            color: #38bdf8;
+        }
+
+        .project {
+            background: #172033;
+            padding: 25px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+        }
+
+        .project p {
+            color: #94a3b8;
+            margin-top: 12px;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>CYR.</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/cyr-02">GitHub</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="tag">JAVA DEVELOPER · AI EXPLORER</div>
+
+    <h1>Hello, I'm <span>CYR.</span></h1>
+
+    <p>
+        A developer passionate about Java Backend<br>
+        Artificial Intelligence and Agent Applications.
+    </p>
+
+    <a class="button" href="#projects">Explore My Projects →</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        专注于 Java 后端开发与人工智能应用，
+        正在探索 Spring Boot、Spring AI、
+        RAG 和 AI Agent。
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="project">
+        <h3>AI Agent</h3>
+        <p>基于 Spring AI 构建的智能 Agent 项目。</p>
+    </div>
+
+    <div class="project">
+        <h3>AI Rent Platform</h3>
+        <p>基于 Spring Boot 的 AI 算力租赁平台。</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 CYR. Built with GitHub Pages.
+</footer>
+
+</body>
+</html>
